@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Analytics & Prediction Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="client-dashboard">
+  <div class="container">
+    <h2>📊 Client Analytics & Prediction Dashboard</h2>
+
+    <div class="chart-card">
+      <div class="chart-header">
+        <h3>📈 Analytics Overview</h3>
+        <button class="refresh-btn" onclick="refreshAnalytics()">🔄 Refresh</button>
+      </div>
+      <canvas id="chart"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h3>🔮 Make a Prediction</h3>
+      <p style="color: #6b7280; margin-bottom: 16px; font-size: 14px;">Enter your details below to get a personalized prediction</p>
+      
+      <div class="input-group">
+        <div style="display: flex; flex-direction: column;">
+          <label style="color: #374151; font-weight: 600; margin-bottom: 6px; font-size: 14px;">Age</label>
+          <input type="number" id="age" placeholder="Enter your age" min="0" max="120">
+        </div>
+        <div style="display: flex; flex-direction: column;">
+          <label style="color: #374151; font-weight: 600; margin-bottom: 6px; font-size: 14px;">Annual Income</label>
+          <input type="number" id="income" placeholder="Enter annual income" min="0">
+        </div>
+        <div style="display: flex; flex-direction: column;">
+          <label style="color: #374151; font-weight: 600; margin-bottom: 6px; font-size: 14px;">Spending Score (0-100)</label>
+          <input type="number" id="score" placeholder="Enter spending score" min="0" max="100">
+        </div>
+      </div>
+      
+      <div class="button-group">
+        <button class="predict-btn" onclick="predict()">🚀 Get Prediction</button>
+        <button class="clear-btn" onclick="clearPrediction()">🗑️ Clear</button>
+      </div>
+      
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/static/client.js"></script>
+</body>
+</html>

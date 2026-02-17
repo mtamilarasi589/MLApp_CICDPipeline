@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="admin-dashboard">
+  <div class="container">
+    <h2>📊 Admin Dashboard</h2>
+
+    <div class="chart-card">
+      <h3>📈 Upload & Train Dataset</h3>
+      <p style="color: #6b7280; margin-bottom: 20px; font-size: 14px;">Upload your CSV file and train the machine learning model</p>
+      
+      <div class="upload-section">
+        <label class="upload-label" for="csvFile">
+          <div class="upload-icon">📁</div>
+          <div class="upload-text">Click to select a CSV file or drag and drop</div>
+          <div style="font-size: 13px; color: #9ca3af; margin-top: 4px;">Max 100MB • .csv format</div>
+        </label>
+        <input type="file" id="csvFile" accept=".csv">
+      </div>
+      
+      <div style="margin-top: 20px;">
+        <button onclick="upload()" class="button">
+          🚀 Upload & Train Model
+        </button>
+      </div>
+
+      <div id="msg"></div>
+    </div>
+
+    <div class="chart-card" style="margin-top: 24px;">
+      
+    </div>
+  </div>
+
+  <script src="/static/admin.js"></script>
+</body>
+</html>

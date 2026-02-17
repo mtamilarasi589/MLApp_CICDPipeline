@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="login-wrapper">
+    <div class="card">
+      <div class="logo">
+        <h1>🔐 ML Portal</h1>
+      </div>
+      <p class="lead">Sign in to your account</p>
+      
+      <form method="POST" action="/login">
+        <div class="input-group">
+          <input 
+            type="text" 
+            name="username" 
+            placeholder="Enter your username" 
+            required
+            autocomplete="username"
+          >
+          <input 
+            type="password" 
+            name="password" 
+            placeholder="Enter your password" 
+            required
+            autocomplete="current-password"
+          >
+        </div>
+        <button type="submit" class="button">Sign In</button>
+      </form>
+
+     
+    </div>
+  </div>
+
+</body>
+</html>
